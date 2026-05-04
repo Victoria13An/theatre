@@ -8,7 +8,7 @@ import ContactsPage from './pages/ContactsPage';
 import AuthPage from './pages/AuthPage';
 import PrivateRoute from './components/PrivateRoute';
 import { isAuthenticated, getCurrentUser, logout } from './auth';
-import '../App.css'; 
+import './App.css'; 
 
 function App() {
   const [auth, setAuth] = useState(false);
